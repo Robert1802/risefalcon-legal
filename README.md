@@ -3,6 +3,7 @@
 Privacy policies and terms of use for RiseFalcon apps, served with GitHub Pages.
 
 - Frequencies: [privacy](https://robert1802.github.io/risefalcon-legal/frequencies/privacy.html) · [terms](https://robert1802.github.io/risefalcon-legal/frequencies/terms.html)
+- Infinity Camera: [privacy](https://robert1802.github.io/risefalcon-legal/infinitycamera/privacy.html) · [terms](https://robert1802.github.io/risefalcon-legal/infinitycamera/terms.html)
 - Moonleaf: [privacy](https://robert1802.github.io/risefalcon-legal/moonleaf/privacy.html) · [terms](https://robert1802.github.io/risefalcon-legal/moonleaf/terms.html)
 - Overlevel: [privacy](https://robert1802.github.io/risefalcon-legal/overlevel/privacy.html) · [terms](https://robert1802.github.io/risefalcon-legal/overlevel/terms.html)
 
